@@ -1,20 +1,6 @@
 <html><head></head><body><h1>Employee Leave Management System — Wiki</h1>
 <p>Welcome to the official wiki for the <strong>Employee Leave Management System</strong> — a full-stack Node.js + Apollo GraphQL + SQLite project with a dashboard-style frontend.</p>
 
-## 📚 Table of Contents
-
-1. [[Project Overview](https://claude.ai/chat/b8ebda76-198a-41d4-b9a6-ff0880247cee#1-project-overview)](#1-project-overview)
-2. [[Tech Stack](https://claude.ai/chat/b8ebda76-198a-41d4-b9a6-ff0880247cee#2-tech-stack)](#2-tech-stack)
-3. [[Folder Structure](https://claude.ai/chat/b8ebda76-198a-41d4-b9a6-ff0880247cee#3-folder-structure)](#3-folder-structure)
-4. [[Database Schema](https://claude.ai/chat/b8ebda76-198a-41d4-b9a6-ff0880247cee#4-database-schema)](#4-database-schema)
-5. [[GraphQL API Reference](https://claude.ai/chat/b8ebda76-198a-41d4-b9a6-ff0880247cee#5-graphql-api-reference)](#5-graphql-api-reference)
-6. [[Business Logic & Rules](https://claude.ai/chat/b8ebda76-198a-41d4-b9a6-ff0880247cee#6-business-logic--rules)](#6-business-logic--rules)
-7. [[Local Setup](https://claude.ai/chat/b8ebda76-198a-41d4-b9a6-ff0880247cee#7-local-setup)](#7-local-setup)
-8. [[Frontend Pages](https://claude.ai/chat/b8ebda76-198a-41d4-b9a6-ff0880247cee#8-frontend-pages)](#8-frontend-pages)
-9. [[Contributing](https://claude.ai/chat/b8ebda76-198a-41d4-b9a6-ff0880247cee#9-contributing)](#9-contributing)
-10. [[Roadmap](https://claude.ai/chat/b8ebda76-198a-41d4-b9a6-ff0880247cee#10-roadmap)](#10-roadmap)
-11. [[FAQ](https://claude.ai/chat/b8ebda76-198a-41d4-b9a6-ff0880247cee#11-faq)](#11-faq)
-
 ---
 
 ## 1. Project Overview
